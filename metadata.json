@@ -1,0 +1,6 @@
+{
+  "name": "DisasterLens AI",
+  "description": "See the Disaster. Understand the Impact. Coordinate the Response. Agentic AI disaster assessment, georeferencing, and emergency coordination platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
